@@ -1,0 +1,985 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T08:31:51.946Z",
+  "trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "stars": 1367,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "name": "obra/superpowers",
+      "stars": 819,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Shell",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "stars": 561,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "stars": 395,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "name": "cursor/plugins",
+      "stars": 215,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 717,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "name": "nginx/nginx",
+      "stars": 135,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "C",
+      "description": "The official NGINX Open Source repository.",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "stars": 113,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "C++",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 495,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 513,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "stars": 293,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "stars": 908,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Shell",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "stars": 272,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "The open-source agent for CI/CD reliability.",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "stars": 498,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 654,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 513,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+    }
+  ],
+  "search": [
+    {
+      "name": "affaan-m/ECC",
+      "stars": 312642,
+      "language": "JavaScript",
+      "query": "llm",
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "stars": 266850,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 212509,
+      "language": "TypeScript",
+      "query": "llm",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "name": "ollama/ollama",
+      "stars": 188446,
+      "language": "Go",
+      "query": "llm",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "stars": 188214,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "name": "f/prompts.chat",
+      "stars": 178824,
+      "language": "MDX",
+      "query": "llm",
+      "url": "https://github.com/f/prompts.chat"
+    },
+    {
+      "name": "huggingface/transformers",
+      "stars": 169345,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/huggingface/transformers"
+    },
+    {
+      "name": "langgenius/dify",
+      "stars": 162083,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/langgenius/dify"
+    },
+    {
+      "name": "open-webui/open-webui",
+      "stars": 159775,
+      "language": "Svelte",
+      "query": "llm",
+      "url": "https://github.com/open-webui/open-webui"
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "stars": 154726,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "stars": 150128,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "stars": 146340,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "stars": 124073,
+      "language": "TypeScript",
+      "query": "llm",
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    {
+      "name": "JuliusBrussee/caveman",
+      "stars": 123588,
+      "language": "Go",
+      "query": "llm",
+      "url": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "name": "browser-use/browser-use",
+      "stars": 122316,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/browser-use/browser-use"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "stars": 201816,
+      "language": "C++",
+      "query": "ml",
+      "url": "https://github.com/tensorflow/tensorflow"
+    },
+    {
+      "name": "rasbt/LLMs-from-scratch",
+      "stars": 109238,
+      "language": "Jupyter Notebook",
+      "query": "ml",
+      "url": "https://github.com/rasbt/LLMs-from-scratch"
+    },
+    {
+      "name": "pytorch/pytorch",
+      "stars": 105730,
+      "language": "Python",
+      "query": "ml",
+      "url": "https://github.com/pytorch/pytorch"
+    },
+    {
+      "name": "Developer-Y/cs-video-courses",
+      "stars": 85091,
+      "language": null,
+      "query": "ml",
+      "url": "https://github.com/Developer-Y/cs-video-courses"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "stars": 81084,
+      "language": "Python",
+      "query": "ml",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    }
+  ],
+  "hn": [
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "points": 964,
+      "comments": 378,
+      "author": "abedelez",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "points": 453,
+      "comments": 132,
+      "author": "eiiot",
+      "url": "https://tinysfo.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681616"
+    },
+    {
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "points": 170,
+      "comments": 67,
+      "author": "BaudouinVH",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50677091"
+    },
+    {
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "points": 78,
+      "comments": 62,
+      "author": "firloop",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50680841"
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "points": 49,
+      "comments": 20,
+      "author": "matthewtoast",
+      "url": "https://trost.co/venndetta/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50682432"
+    },
+    {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "points": 32,
+      "comments": 21,
+      "author": "nathan_f77",
+      "url": "https://fleetlayer.ai/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50675831"
+    },
+    {
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "points": 30,
+      "comments": 32,
+      "author": "nathan_f77",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "hnUrl": "https://news.ycombinator.com/item?id=50685061"
+    },
+    {
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "points": 24,
+      "comments": 13,
+      "author": "webbrain-one",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684551"
+    },
+    {
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "points": 23,
+      "comments": 7,
+      "author": "qtqtqt",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684534"
+    },
+    {
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "points": 15,
+      "comments": 1,
+      "author": "thunderbong",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681678"
+    },
+    {
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "points": 11,
+      "comments": 1,
+      "author": "msall",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "hnUrl": "https://news.ycombinator.com/item?id=50685253"
+    },
+    {
+      "title": "Will We All Go Together When We Go?",
+      "points": 9,
+      "comments": 1,
+      "author": "Anon84",
+      "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50683965"
+    },
+    {
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "points": 8,
+      "comments": 1,
+      "author": "1659447091",
+      "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "hnUrl": "https://news.ycombinator.com/item?id=50685165"
+    },
+    {
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "points": 8,
+      "comments": 2,
+      "author": "g_host56",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684898"
+    },
+    {
+      "title": "Noam Chomsky: The False Promise of ChatGPT",
+      "points": 8,
+      "comments": 1,
+      "author": "Anon84",
+      "url": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684058"
+    },
+    {
+      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "points": 7,
+      "comments": 2,
+      "author": "analyst74",
+      "url": "https://x.com/i/trending/2126384772712648849",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681817"
+    },
+    {
+      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+      "points": 7,
+      "comments": 2,
+      "author": "yogthos",
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "hnUrl": "https://news.ycombinator.com/item?id=50680578"
+    },
+    {
+      "title": "Anthropic: Claude has not been trained to sabotage work",
+      "points": 7,
+      "comments": 0,
+      "author": "enraged_camel",
+      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+      "hnUrl": "https://news.ycombinator.com/item?id=50679673"
+    },
+    {
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "points": 7,
+      "comments": 0,
+      "author": "thunderbong",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50685113"
+    },
+    {
+      "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
+      "points": 7,
+      "comments": 5,
+      "author": "elcritch",
+      "url": "https://news.ycombinator.com/item?id=50680919",
+      "hnUrl": "https://news.ycombinator.com/item?id=50680919"
+    },
+    {
+      "title": "Show HN: A Blender-style 3D editor that runs in the browser",
+      "points": 6,
+      "comments": 0,
+      "author": "davidnaj",
+      "url": "https://www.3d-editor.com",
+      "hnUrl": "https://news.ycombinator.com/item?id=50680096"
+    },
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "points": 6,
+      "comments": 0,
+      "author": "pluc",
+      "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+      "hnUrl": "https://news.ycombinator.com/item?id=50677365"
+    },
+    {
+      "title": "Preparing for a restart after reading Slack",
+      "points": 6,
+      "comments": 1,
+      "author": "anatolii1309",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50677148"
+    },
+    {
+      "title": "Show HN: Wwwet – web based webauthn and SSH and et client",
+      "points": 6,
+      "comments": 0,
+      "author": "blmarket",
+      "url": "https://github.com/blmarket/wwwet",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684808"
+    },
+    {
+      "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
+      "points": 5,
+      "comments": 0,
+      "author": "6581",
+      "url": "https://github.com/anthropics/claude-code/issues/105928",
+      "hnUrl": "https://news.ycombinator.com/item?id=50678433"
+    },
+    {
+      "title": "Show HN: Lean for Engineering",
+      "points": 5,
+      "comments": 9,
+      "author": "whitetiger01",
+      "url": "https://www.physicsbase.ai/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684302"
+    },
+    {
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "points": 5,
+      "comments": 1,
+      "author": "markgavalda",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684252"
+    },
+    {
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "points": 5,
+      "comments": 1,
+      "author": "MrBuddyCasino",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "hnUrl": "https://news.ycombinator.com/item?id=50685907"
+    },
+    {
+      "title": "Claude Sandbagged my Local Inference Kernels – An engineering breakdown",
+      "points": 5,
+      "comments": 2,
+      "author": "wintercharm",
+      "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204",
+      "hnUrl": "https://news.ycombinator.com/item?id=50684592"
+    },
+    {
+      "title": "The math behind large language models",
+      "points": 5,
+      "comments": 0,
+      "author": "dluuuu",
+      "url": "https://avidlive.ai/llm-math",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681853"
+    }
+  ],
+  "ph": [],
+  "arxiv": [],
+  "hf": [
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "likes": 6644,
+      "downloads": 177012,
+      "pipeline": "image-text-to-text",
+      "author": "thinkingmachines",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "likes": 1700,
+      "downloads": 3621301,
+      "pipeline": "image-text-to-text",
+      "author": "unsloth",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "likes": 756,
+      "downloads": 473980,
+      "pipeline": "text-generation",
+      "author": "prism-ml",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "likes": 1467,
+      "downloads": 759937,
+      "pipeline": "",
+      "author": "SulphurAI",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "likes": 1113,
+      "downloads": 1297386,
+      "pipeline": "image-text-to-text",
+      "author": "AtomicChat",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+    },
+    {
+      "id": "inworld/voice-isolator",
+      "likes": 1056,
+      "downloads": 22810,
+      "pipeline": "audio-to-audio",
+      "author": "inworld",
+      "url": "https://huggingface.co/inworld/voice-isolator"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "likes": 13876,
+      "downloads": 3088512,
+      "pipeline": "image-to-video",
+      "author": "Lightricks",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "id": "llamaindex/OCRia-nano-1",
+      "likes": 417,
+      "downloads": 9982,
+      "pipeline": "image-to-text",
+      "author": "llamaindex",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "likes": 374,
+      "downloads": 97896,
+      "pipeline": "text-generation",
+      "author": "ISTA-DASLab",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "likes": 397,
+      "downloads": 2042,
+      "pipeline": "text-to-image",
+      "author": "nvidia",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "likes": 306,
+      "downloads": 974,
+      "pipeline": "image-to-image",
+      "author": "kandinskylab",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "id": "apple/DepthPro2",
+      "likes": 1396,
+      "downloads": 0,
+      "pipeline": "depth-estimation",
+      "author": "apple",
+      "url": "https://huggingface.co/apple/DepthPro2"
+    },
+    {
+      "id": "strata-engine/Inkling-2-Mini-Strata",
+      "likes": 356,
+      "downloads": 5018,
+      "pipeline": "image-text-to-text",
+      "author": "strata-engine",
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
+    },
+    {
+      "id": "baidu/ERNIE-5.5-Flash-Preview",
+      "likes": 433,
+      "downloads": 3585,
+      "pipeline": "text-generation",
+      "author": "baidu",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+    },
+    {
+      "id": "Qwen/Qwen3.8-27B",
+      "likes": 22009,
+      "downloads": 5595700,
+      "pipeline": "image-text-to-text",
+      "author": "Qwen",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
+      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "likes": 382,
+      "downloads": 22971,
+      "pipeline": "text-generation",
+      "author": "orcarouter",
+      "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
+    },
+    {
+      "id": "ai-sage/GigaChat4-708B-A41B",
+      "likes": 146,
+      "downloads": 644,
+      "pipeline": "text-generation",
+      "author": "ai-sage",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+    },
+    {
+      "id": "inclusionAI/Ling-3.2-air",
+      "likes": 331,
+      "downloads": 2797,
+      "pipeline": "",
+      "author": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+    },
+    {
+      "id": "sand-ai/MAGI-2-preview",
+      "likes": 421,
+      "downloads": 0,
+      "pipeline": "image-text-to-video",
+      "author": "sand-ai",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+    },
+    {
+      "id": "facebook/sam-3d-body-dinov3",
+      "likes": 2237,
+      "downloads": 22313,
+      "pipeline": "",
+      "author": "facebook",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+    }
+  ],
+  "devto": [
+    {
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "reactions": 29,
+      "comments": 9,
+      "tags": [
+        "ai",
+        "showdev",
+        "nextjs",
+        "webdev"
+      ],
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl"
+    },
+    {
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "reactions": 27,
+      "comments": 5,
+      "tags": [
+        "ai",
+        "discuss",
+        "programming",
+        "beginners"
+      ],
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"
+    },
+    {
+      "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
+      "reactions": 16,
+      "comments": 3,
+      "tags": [
+        "ai",
+        "agents",
+        "testing",
+        "architecture"
+      ],
+      "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e"
+    },
+    {
+      "title": "I put a ghost on Kiro's Approve button",
+      "reactions": 9,
+      "comments": 3,
+      "tags": [
+        "kiro",
+        "ai",
+        "security",
+        "hackathon"
+      ],
+      "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0"
+    },
+    {
+      "title": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and How We Cut Startup Payloads by 99%",
+      "reactions": 9,
+      "comments": 2,
+      "tags": [
+        "ai",
+        "showdev",
+        "webdev",
+        "typescript"
+      ],
+      "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf"
+    },
+    {
+      "title": "I Beat Datasets Built By Frontier Labs. Now Go Check My Math.",
+      "reactions": 7,
+      "comments": 3,
+      "tags": [
+        "ai",
+        "opensource",
+        "machinelearning",
+        "datascience"
+      ],
+      "url": "https://dev.to/sumama-jameel/i-beat-datasets-built-by-frontier-labs-now-go-check-my-math-5d36"
+    },
+    {
+      "title": "I Burned 2 Weeks And 50 Hours Of Free GPU To Make A Model Worse",
+      "reactions": 7,
+      "comments": 2,
+      "tags": [
+        "machinelearning",
+        "ai",
+        "buildinpublic",
+        "opensource"
+      ],
+      "url": "https://dev.to/sumama-jameel/i-burned-2-weeks-and-50-hours-of-free-gpu-to-make-a-model-worse-po0"
+    },
+    {
+      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "reactions": 7,
+      "comments": 11,
+      "tags": [
+        "ai",
+        "security",
+        "devtools",
+        "opensource"
+      ],
+      "url": "https://dev.to/kozerkarol/i-gave-claude-code-a-poisoned-setup-guide-what-stopped-it-and-what-would-not-have-pea"
+    },
+    {
+      "title": "OpenAI accuses Apple of stealing trade secrets in countersuit",
+      "reactions": 6,
+      "comments": 1,
+      "tags": [
+        "openai",
+        "apple",
+        "ai",
+        "technology"
+      ],
+      "url": "https://dev.to/the_daily_flare/openai-accuses-apple-of-stealing-trade-secrets-in-countersuit-3lkc"
+    },
+    {
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "reactions": 6,
+      "comments": 13,
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "llm"
+      ],
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54"
+    },
+    {
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "reactions": 6,
+      "comments": 1,
+      "tags": [
+        "discuss",
+        "ai",
+        "agents",
+        "productivity"
+      ],
+      "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7"
+    },
+    {
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "reactions": 5,
+      "comments": 6,
+      "tags": [
+        "ai",
+        "tooling",
+        "architecture",
+        "productivity"
+      ],
+      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli"
+    },
+    {
+      "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "reactions": 4,
+      "comments": 2,
+      "tags": [
+        "claudecode",
+        "ollama",
+        "ai",
+        "tutorial"
+      ],
+      "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0"
+    },
+    {
+      "title": "What serving fleets pay for agent history, and the 620-token prompt that stays flat",
+      "reactions": 3,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "performance"
+      ],
+      "url": "https://dev.to/shalendra_gaur_ecd0567a49/what-serving-fleets-pay-for-agent-history-and-the-620-token-prompt-that-stays-flat-1edo"
+    },
+    {
+      "title": "Schema-Valid Isn't Correct: Parse LLM Output With Pydantic, Then Let Your Domain Refuse It",
+      "reactions": 3,
+      "comments": 2,
+      "tags": [
+        "python",
+        "ai",
+        "llm",
+        "architecture"
+      ],
+      "url": "https://dev.to/gabrielanhaia/schema-valid-isnt-correct-parse-llm-output-with-pydantic-then-let-your-domain-refuse-it-i1c"
+    },
+    {
+      "title": "Sending PDFs to an LLM: Every Page Is Text and an Image, and You Pay for Both",
+      "reactions": 3,
+      "comments": 2,
+      "tags": [
+        "ai",
+        "llm",
+        "multimodal",
+        "typescript"
+      ],
+      "url": "https://dev.to/grimicorn/sending-pdfs-to-an-llm-every-page-is-text-and-an-image-and-you-pay-for-both-3bfh"
+    },
+    {
+      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+      "reactions": 2,
+      "comments": 2,
+      "tags": [
+        "ai",
+        "machinelearning",
+        "showdev",
+        "career"
+      ],
+      "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf"
+    },
+    {
+      "title": "MoE models: how a 30B LLM runs on a PC with 8 GB of VRAM",
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "hardware",
+        "llm",
+        "machinelearning"
+      ],
+      "url": "https://dev.to/ionel_brulea_e08988936646/moe-models-how-a-30b-llm-runs-on-a-pc-with-8-gb-of-vram-2b4"
+    },
+    {
+      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "design",
+        "cloud",
+        "ai",
+        "portfolio"
+      ],
+      "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a"
+    },
+    {
+      "title": "npm Installs Codex as 3 Files on Windows. Launch the Wrong One: Not a Valid Win32 App",
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "windows",
+        "node",
+        "rust",
+        "ai"
+      ],
+      "url": "https://dev.to/gabrielanhaia/npm-installs-codex-as-3-files-on-windows-launch-the-wrong-one-not-a-valid-win32-app-57jf"
+    }
+  ],
+  "lobsters": [
+    {
+      "title": "The need for a formally verifiable mainstream programming language",
+      "score": 28,
+      "comments": 26,
+      "tags": [
+        "ai",
+        "building-ai-tooling",
+        "formalmethods",
+        "plt"
+      ],
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/"
+    },
+    {
+      "title": "9/UX: a Macintosh-inspired desktop for 9front",
+      "score": 21,
+      "comments": 7,
+      "tags": [
+        "ai",
+        "osdev"
+      ],
+      "url": "https://progrium.github.io/9ux/"
+    },
+    {
+      "title": "Flat/non-higher-order construction of ANF via mutable holes",
+      "score": 7,
+      "comments": 1,
+      "tags": [
+        "ml",
+        "plt"
+      ],
+      "url": "https://blueberrywren.dev/blog/anf-mutable/"
+    },
+    {
+      "title": "Matrix Multiplication is Θ(n^2.25)",
+      "score": 6,
+      "comments": 10,
+      "tags": [
+        "ai",
+        "math",
+        "pdf"
+      ],
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+    }
+  ]
+}
