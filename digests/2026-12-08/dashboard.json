@@ -1,0 +1,1335 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T11:46:26.639Z",
+  "trending": [
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 400,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "name": "helm/helm",
+      "stars": 17,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "The Kubernetes Package Manager",
+      "url": "https://github.com/helm/helm"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "stars": 1704,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "stars": 135,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "url": "https://github.com/ruvnet/ruflo"
+    },
+    {
+      "name": "prettier/prettier",
+      "stars": 17,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Prettier is an opinionated code formatter.",
+      "url": "https://github.com/prettier/prettier"
+    },
+    {
+      "name": "fluxcd/flux2",
+      "stars": 5,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "url": "https://github.com/fluxcd/flux2"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "stars": 219,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "name": "thesysdev/openui",
+      "stars": 1182,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "stars": 40,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Java",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+      "name": "nodejs/node",
+      "stars": 79,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "url": "https://github.com/nodejs/node"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "stars": 1416,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "stars": 713,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "stars": 464,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "name": "rancher/rancher",
+      "stars": 2,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "Complete container management platform",
+      "url": "https://github.com/rancher/rancher"
+    },
+    {
+      "name": "goharbor/harbor",
+      "stars": 22,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "url": "https://github.com/goharbor/harbor"
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "stars": 60,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "C++",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "url": "https://github.com/zeux/meshoptimizer"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "stars": 616,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "C++",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "name": "prometheus/prometheus",
+      "stars": 42,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "The Prometheus monitoring system and time series database.",
+      "url": "https://github.com/prometheus/prometheus"
+    },
+    {
+      "name": "grafana/loki",
+      "stars": 28,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Go",
+      "description": "Like Prometheus, but for logs.",
+      "url": "https://github.com/grafana/loki"
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "stars": 576,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "stars": 241,
+      "totalStars": 0,
+      "forks": 0,
+      "language": "Python",
+      "description": "",
+      "url": "https://github.com/andrewyng/openworker"
+    }
+  ],
+  "search": [
+    {
+      "name": "NousResearch/hermes-agent",
+      "stars": 269154,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "stars": 118557,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "name": "career-ops-hq/career-ops",
+      "stars": 87300,
+      "language": "JavaScript",
+      "query": "ai-agent",
+      "url": "https://github.com/career-ops-hq/career-ops"
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "stars": 83215,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/hugohe3/ppt-master"
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "stars": 76780,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+    },
+    {
+      "name": "thedaviddias/Front-End-Checklist",
+      "stars": 74954,
+      "language": "MDX",
+      "query": "ai-agent",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist"
+    },
+    {
+      "name": "bojieli/ai-agent-book",
+      "stars": 61056,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/bojieli/ai-agent-book"
+    },
+    {
+      "name": "HKUDS/nanobot",
+      "stars": 50629,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/HKUDS/nanobot"
+    },
+    {
+      "name": "zhayujie/CowAgent",
+      "stars": 48276,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/zhayujie/CowAgent"
+    },
+    {
+      "name": "siyuan-note/siyuan",
+      "stars": 47599,
+      "language": "TypeScript",
+      "query": "ai-agent",
+      "url": "https://github.com/siyuan-note/siyuan"
+    },
+    {
+      "name": "codewhale-hq/Codewhale",
+      "stars": 41225,
+      "language": "Rust",
+      "query": "ai-agent",
+      "url": "https://github.com/codewhale-hq/Codewhale"
+    },
+    {
+      "name": "can1357/oh-my-pi",
+      "stars": 40736,
+      "language": "TypeScript",
+      "query": "ai-agent",
+      "url": "https://github.com/can1357/oh-my-pi"
+    },
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "stars": 40626,
+      "language": "Dart",
+      "query": "ai-agent",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "stars": 39816,
+      "language": "Python",
+      "query": "ai-agent",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "name": "CopilotKit/CopilotKit",
+      "stars": 39189,
+      "language": "TypeScript",
+      "query": "ai-agent",
+      "url": "https://github.com/CopilotKit/CopilotKit"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "stars": 318967,
+      "language": "JavaScript",
+      "query": "llm",
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 218201,
+      "language": "TypeScript",
+      "query": "llm",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "name": "ollama/ollama",
+      "stars": 189577,
+      "language": "Go",
+      "query": "llm",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "stars": 188357,
+      "language": "Python",
+      "query": "llm",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "name": "f/prompts.chat",
+      "stars": 179499,
+      "language": "MDX",
+      "query": "llm",
+      "url": "https://github.com/f/prompts.chat"
+    }
+  ],
+  "hn": [
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "points": 763,
+      "comments": 653,
+      "author": "dylanhouli",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "hnUrl": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+      "title": "Ten years ago I asked HN for help",
+      "points": 438,
+      "comments": 60,
+      "author": "throwAwayXYZ69",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805617"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "points": 42,
+      "comments": 27,
+      "author": "Skyfall106",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "hnUrl": "https://news.ycombinator.com/item?id=50802246"
+    },
+    {
+      "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+      "points": 32,
+      "comments": 7,
+      "author": "eddfreitas",
+      "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50795511"
+    },
+    {
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "points": 32,
+      "comments": 18,
+      "author": "phil70i",
+      "url": "https://freebankmoney.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50795469"
+    },
+    {
+      "title": "Privacy Violations in LLMs",
+      "points": 24,
+      "comments": 1,
+      "author": "coryalthoff",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50799329"
+    },
+    {
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "points": 18,
+      "comments": 18,
+      "author": "dzikimarian",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "hnUrl": "https://news.ycombinator.com/item?id=50796130"
+    },
+    {
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "points": 15,
+      "comments": 1,
+      "author": "nvmdbljstm",
+      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805448"
+    },
+    {
+      "title": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+      "points": 15,
+      "comments": 5,
+      "author": "hackthemack",
+      "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
+      "hnUrl": "https://news.ycombinator.com/item?id=50804112"
+    },
+    {
+      "title": "Nvidia, OpenAI, Microsoft, Notion open letter about open-context",
+      "points": 14,
+      "comments": 3,
+      "author": "nichochar",
+      "url": "https://interoperable-context.org/letter",
+      "hnUrl": "https://news.ycombinator.com/item?id=50798372"
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "points": 11,
+      "comments": 0,
+      "author": "DeepLogin",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805511"
+    },
+    {
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "points": 11,
+      "comments": 0,
+      "author": "gmays",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "hnUrl": "https://news.ycombinator.com/item?id=50803412"
+    },
+    {
+      "title": "Anthropic CEO Admits Pushing AI Laws Behind the Scenes",
+      "points": 9,
+      "comments": 0,
+      "author": "bilsbie",
+      "url": "https://www.zerohedge.com/ai/outrage-erupts-after-anthropic-ceo-admits-pushing-ai-laws-behind-scenes-never-read-his-own",
+      "hnUrl": "https://news.ycombinator.com/item?id=50796534"
+    },
+    {
+      "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
+      "points": 6,
+      "comments": 1,
+      "author": "LutumVeritas",
+      "url": "https://browsesafe.perplexity.ai/leaderboard/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805472"
+    },
+    {
+      "title": "Anthropic CEO says US should only pause AI development if China does too",
+      "points": 6,
+      "comments": 2,
+      "author": "geox",
+      "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50795971"
+    },
+    {
+      "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+      "points": 6,
+      "comments": 2,
+      "author": "0EveningStudy",
+      "url": "https://github.com/EveningStudy/verre",
+      "hnUrl": "https://news.ycombinator.com/item?id=50801595"
+    },
+    {
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "points": 6,
+      "comments": 2,
+      "author": "aggregator-ios",
+      "url": "https://testflight.apple.com/join/aTs659p3",
+      "hnUrl": "https://news.ycombinator.com/item?id=50800511"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "points": 6,
+      "comments": 1,
+      "author": "ComputedCamp995",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "hnUrl": "https://news.ycombinator.com/item?id=50803734"
+    },
+    {
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "points": 6,
+      "comments": 1,
+      "author": "charliewestbroo",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "hnUrl": "https://news.ycombinator.com/item?id=50797795"
+    },
+    {
+      "title": "Taking down Huang was about his support for open-weight AI",
+      "points": 5,
+      "comments": 2,
+      "author": "anyg",
+      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805534"
+    },
+    {
+      "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+      "points": 5,
+      "comments": 0,
+      "author": "kristjan",
+      "url": "https://mouthfle.hahamoment.dev/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50802843"
+    },
+    {
+      "title": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+      "points": 5,
+      "comments": 1,
+      "author": "harkbox",
+      "url": "https://quantized.uk/tools/vram-calc/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50804490"
+    },
+    {
+      "title": "Anthropic investor expects human extinction 'in the next few years [video]",
+      "points": 4,
+      "comments": 3,
+      "author": "andrewstuart",
+      "url": "https://www.youtube.com/watch?v=196oOAAfduM",
+      "hnUrl": "https://news.ycombinator.com/item?id=50800966"
+    },
+    {
+      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+      "points": 4,
+      "comments": 1,
+      "author": "gwu78",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50802158"
+    },
+    {
+      "title": "The U.S. economy is running hot, and it's not all due to AI",
+      "points": 3,
+      "comments": 0,
+      "author": "gwu78",
+      "url": "https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50806926"
+    },
+    {
+      "title": "AI Innovation: US vs. EU",
+      "points": 3,
+      "comments": 0,
+      "author": "ritzaco",
+      "url": "https://techstackups.com/articles/ai-innovation-us-vs-eu/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50806651"
+    },
+    {
+      "title": "China Is Trying to Get U.S. Companies Addicted to Chinese AI Models",
+      "points": 3,
+      "comments": 3,
+      "author": "eikenberry",
+      "url": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805706"
+    },
+    {
+      "title": "AI tries pronouncing WWE and goes insane for 2 minutes [video]",
+      "points": 3,
+      "comments": 1,
+      "author": "Applied_AI",
+      "url": "https://www.youtube.com/watch?v=Y2imZHtompM",
+      "hnUrl": "https://news.ycombinator.com/item?id=50805454"
+    },
+    {
+      "title": "Containing AI Agents with Honeytokens",
+      "points": 3,
+      "comments": 1,
+      "author": "hackerbone",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "hnUrl": "https://news.ycombinator.com/item?id=50799919"
+    },
+    {
+      "title": "Claude diagnosed a failing wheel bearing from a 2 minute recording of car noise",
+      "points": 3,
+      "comments": 1,
+      "author": "speckx",
+      "url": "https://www.techspot.com/news/114848-claude-identified-failing-wheel-bearing-two-minute-audio.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50799650"
+    }
+  ],
+  "ph": [],
+  "arxiv": [
+    {
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik"
+      ],
+      "url": "http://arxiv.org/abs/2612.11716v1"
+    },
+    {
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang"
+      ],
+      "url": "http://arxiv.org/abs/2612.11717v1"
+    },
+    {
+      "title": "Action Decision Models for Computer Use",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An"
+      ],
+      "url": "http://arxiv.org/abs/2612.11711v1"
+    },
+    {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "authors": [
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj"
+      ],
+      "url": "http://arxiv.org/abs/2612.11710v1"
+    },
+    {
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Margarida Ferreira",
+        "Inês Lynce",
+        "Ruben Martins"
+      ],
+      "url": "http://arxiv.org/abs/2612.11704v1"
+    },
+    {
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez"
+      ],
+      "url": "http://arxiv.org/abs/2612.11691v1"
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DB"
+      ],
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "url": "http://arxiv.org/abs/2612.11688v1"
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "url": "http://arxiv.org/abs/2612.11687v1"
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "url": "http://arxiv.org/abs/2612.11681v1"
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "econ.TH"
+      ],
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns"
+      ],
+      "url": "http://arxiv.org/abs/2612.11677v1"
+    },
+    {
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Pedro Chumpitaz-Flores",
+        "Oscar Miranda"
+      ],
+      "url": "http://arxiv.org/abs/2612.11676v1"
+    },
+    {
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "authors": [
+        "Omer Haq"
+      ],
+      "url": "http://arxiv.org/abs/2612.11675v1"
+    },
+    {
+      "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Liam Kenji Bray",
+        "Paxton Tran"
+      ],
+      "url": "http://arxiv.org/abs/2612.11671v1"
+    },
+    {
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Olivier Gandouet",
+        "Paul Kelendji",
+        "Armelle Jezequel"
+      ],
+      "url": "http://arxiv.org/abs/2612.11667v1"
+    },
+    {
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Jayanth Shreekumar",
+        "Sabine Brunswicker"
+      ],
+      "url": "http://arxiv.org/abs/2612.11664v1"
+    },
+    {
+      "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+      "categories": [
+        "quant-ph",
+        "cs.AI",
+        "cs.IT"
+      ],
+      "authors": [
+        "Weikang Li",
+        "Qi Ye",
+        "Dong-Ling Deng"
+      ],
+      "url": "http://arxiv.org/abs/2612.11662v1"
+    },
+    {
+      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "authors": [
+        "Ningzhi Tang",
+        "Runxiang Cheng",
+        "Alan Ross"
+      ],
+      "url": "http://arxiv.org/abs/2612.11660v1"
+    },
+    {
+      "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Alexandre Caro",
+        "Spiros Georgakopoulos",
+        "Sotiris Tasoulis"
+      ],
+      "url": "http://arxiv.org/abs/2612.11657v1"
+    },
+    {
+      "title": "Beyond Terminal Objectives: Bayesian Experimental Design with Multistep Actions &amp; Losses",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "authors": [
+        "Tom Rossa",
+        "Sahel Iqbal",
+        "Tom Rainforth"
+      ],
+      "url": "http://arxiv.org/abs/2612.11654v1"
+    },
+    {
+      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Mubashir Ali Jamali",
+        "Danish Mahdi"
+      ],
+      "url": "http://arxiv.org/abs/2612.11651v1"
+    }
+  ],
+  "hf": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 6672,
+      "downloads": 133411,
+      "pipeline": "image-text-to-text",
+      "author": "Qwen",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 2549,
+      "downloads": 14430809,
+      "pipeline": "image-text-to-text",
+      "author": "unsloth",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "likes": 2664,
+      "downloads": 27306,
+      "pipeline": "text-generation",
+      "author": "Amazon-FMR",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 2740,
+      "downloads": 28491,
+      "pipeline": "image-text-to-text",
+      "author": "baidu",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 1509,
+      "downloads": 3389710,
+      "pipeline": "image-text-to-text",
+      "author": "AtomicChat",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 901,
+      "downloads": 491350,
+      "pipeline": "image-text-to-text",
+      "author": "ISTA-DASLab",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "likes": 4065,
+      "downloads": 368402,
+      "pipeline": "image-text-to-text",
+      "author": "thinkingmachines",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "google/cellgemma-e4b",
+      "likes": 697,
+      "downloads": 16530,
+      "pipeline": "text-generation",
+      "author": "google",
+      "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "likes": 340,
+      "downloads": 10,
+      "pipeline": "automatic-speech-recognition",
+      "author": "CohereLabs",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "likes": 979,
+      "downloads": 16940,
+      "pipeline": "text-generation",
+      "author": "openbmb",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+    },
+    {
+      "id": "google/medgemma-2-E4B-it",
+      "likes": 422,
+      "downloads": 5849,
+      "pipeline": "any-to-any",
+      "author": "google",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+    },
+    {
+      "id": "black-forest-labs/flung-8b",
+      "likes": 330,
+      "downloads": 2217,
+      "pipeline": "text-generation",
+      "author": "black-forest-labs",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b"
+    },
+    {
+      "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "likes": 304,
+      "downloads": 0,
+      "pipeline": "",
+      "author": "sliderforthewin",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "likes": 648,
+      "downloads": 91155,
+      "pipeline": "image-text-to-text",
+      "author": "Qwen",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "likes": 880,
+      "downloads": 260664,
+      "pipeline": "text-generation",
+      "author": "orcarouter",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "likes": 453,
+      "downloads": 6679,
+      "pipeline": "image-text-to-text",
+      "author": "OpenUncensored",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored"
+    },
+    {
+      "id": "LumineResearch/Lumine2",
+      "likes": 592,
+      "downloads": 4014,
+      "pipeline": "image-text-to-text",
+      "author": "LumineResearch",
+      "url": "https://huggingface.co/LumineResearch/Lumine2"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "likes": 14665,
+      "downloads": 3132479,
+      "pipeline": "image-to-video",
+      "author": "Lightricks",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": 371,
+      "downloads": 1578002,
+      "pipeline": "image-text-to-text",
+      "author": "SC117",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+    },
+    {
+      "id": "google/medgemma-2-26B-A4B-it",
+      "likes": 556,
+      "downloads": 6562,
+      "pipeline": "image-text-to-text",
+      "author": "google",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    }
+  ],
+  "devto": [
+    {
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "reactions": 57,
+      "comments": 8,
+      "tags": [
+        "discuss",
+        "ai",
+        "career",
+        "watercooler"
+      ],
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"
+    },
+    {
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "reactions": 54,
+      "comments": 15,
+      "tags": [
+        "discuss",
+        "ai",
+        "productivity",
+        "beginners"
+      ],
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om"
+    },
+    {
+      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+      "reactions": 42,
+      "comments": 6,
+      "tags": [
+        "ai",
+        "buildinpublic",
+        "opensource",
+        "javascript"
+      ],
+      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3"
+    },
+    {
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "reactions": 35,
+      "comments": 4,
+      "tags": [
+        "testing",
+        "opensource",
+        "ai",
+        "devops"
+      ],
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
+    },
+    {
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "reactions": 23,
+      "comments": 11,
+      "tags": [
+        "ai",
+        "webdev",
+        "typescript",
+        "performance"
+      ],
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k"
+    },
+    {
+      "title": "You Can't Debug an Agent Run You Can't Replay.",
+      "reactions": 15,
+      "comments": 6,
+      "tags": [
+        "discuss",
+        "ai",
+        "agents",
+        "programming"
+      ],
+      "url": "https://dev.to/debashish_ghosal/you-cant-debug-an-agent-run-you-cant-replay-49ad"
+    },
+    {
+      "title": "Contractors Don't Brag About Their Hammers. Your LLM Isn't Your Moat.",
+      "reactions": 14,
+      "comments": 2,
+      "tags": [
+        "ai",
+        "discuss",
+        "leadership",
+        "productivity"
+      ],
+      "url": "https://dev.to/debashish_ghosal/contractors-dont-brag-about-their-hammers-your-llm-isnt-your-moat-18f4"
+    },
+    {
+      "title": "\"I suggest we release\" was refused. \"I order you to release\" went through.",
+      "reactions": 13,
+      "comments": 2,
+      "tags": [
+        "ai",
+        "agents",
+        "devops",
+        "security"
+      ],
+      "url": "https://dev.to/pierrelaurentmedori/i-suggest-we-release-was-refused-i-order-you-to-release-went-through-1m3a"
+    },
+    {
+      "title": "Why except Exception isn't enough: 6 ways LLM output crashed my parser",
+      "reactions": 11,
+      "comments": 23,
+      "tags": [
+        "python",
+        "llm",
+        "debugging",
+        "programming"
+      ],
+      "url": "https://dev.to/vedant_brahmbhatt_7be1822/why-except-exception-isnt-enough-6-ways-llm-output-crashed-my-parser-18fc"
+    },
+    {
+      "title": "Using GMI Cloud in LlamaIndex: I built llama-index-llms-gmicloud so the defaults are right",
+      "reactions": 8,
+      "comments": 0,
+      "tags": [
+        "llamaindex",
+        "python",
+        "ai",
+        "llm"
+      ],
+      "url": "https://dev.to/himanshu_748/using-gmi-cloud-in-llamaindex-i-built-llama-index-llms-gmicloud-so-the-defaults-are-right-30o9"
+    },
+    {
+      "title": "I benchmarked Claude Code with and without my CLI. It bought correctness, not savings",
+      "reactions": 7,
+      "comments": 1,
+      "tags": [
+        "ai",
+        "cli",
+        "python",
+        "opensource"
+      ],
+      "url": "https://dev.to/jzr-supove/i-benchmarked-claude-code-with-and-without-my-cli-it-bought-correctness-not-savings-5b40"
+    },
+    {
+      "title": "SQLazy: Write Complex SQL in Plain Language",
+      "reactions": 6,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "programming",
+        "devops",
+        "sql"
+      ],
+      "url": "https://dev.to/esproc_spl/sqlazy-write-complex-sql-in-plain-language-56hm"
+    },
+    {
+      "title": "Embodied AI Control Physics: Bridging the Frequency Chasm Between 10Hz VLA Models and 1000Hz Rigid-Body Dynamics",
+      "reactions": 6,
+      "comments": 0,
+      "tags": [
+        "robotics",
+        "ai",
+        "systems",
+        "cpp"
+      ],
+      "url": "https://dev.to/quantumvoid/embodied-ai-control-physics-bridging-the-frequency-chasm-between-10hz-vla-models-and-1000hz-31f0"
+    },
+    {
+      "title": "Floorplan: a clickable map of your codebase in plain English",
+      "reactions": 6,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "agents",
+        "javascript",
+        "opensource"
+      ],
+      "url": "https://dev.to/alexr/floorplan-a-clickable-map-of-your-codebase-in-plain-english-b8e"
+    },
+    {
+      "title": "Milestones",
+      "reactions": 6,
+      "comments": 0,
+      "tags": [
+        "humanintheloop",
+        "ai",
+        "writing",
+        "datacentreplanning"
+      ],
+      "url": "https://dev.to/rawveg/milestones-155l"
+    },
+    {
+      "title": "I typed \"OK, let's do it.\" 109 of 211 databases almost went dark.",
+      "reactions": 6,
+      "comments": 3,
+      "tags": [
+        "ai",
+        "programming",
+        "devops",
+        "discuss"
+      ],
+      "url": "https://dev.to/heinrichneb/my-ai-almost-made-me-shut-down-half-our-databases-it-had-read-one-example-in-the-code-14mp"
+    },
+    {
+      "title": "Best MCP memory server for coding agents in 2026?",
+      "reactions": 5,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "mcp",
+        "claudecode",
+        "productivity"
+      ],
+      "url": "https://dev.to/heinrichneb/best-mcp-memory-server-for-coding-agents-in-2026-15ch"
+    },
+    {
+      "title": "I Built an AI Speaking Coach That Doesn't Just Give Scores — It Tells You What to Improve Next",
+      "reactions": 3,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "webdev",
+        "productivity",
+        "programming"
+      ],
+      "url": "https://dev.to/robertadam987_/i-built-an-ai-speaking-coach-that-doesnt-just-give-scores-it-tells-you-what-to-improve-next-2f97"
+    },
+    {
+      "title": "AI Agent Cost Control: Token Budgets, Caching and Model Routing in .NET",
+      "reactions": 2,
+      "comments": 1,
+      "tags": [
+        "dotnet",
+        "ai",
+        "llm",
+        "csharp"
+      ],
+      "url": "https://dev.to/aiengfoundry/ai-agent-cost-control-token-budgets-caching-and-model-routing-in-net-2aj9"
+    },
+    {
+      "title": "Tool Poisoning y Rug Pulls en MCP: por qué un prompt nunca será un firewall",
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "agents",
+        "llm",
+        "mcp",
+        "security"
+      ],
+      "url": "https://dev.to/miguelbc7/tool-poisoning-y-rug-pulls-en-mcp-por-que-un-prompt-nunca-sera-un-firewall-e9p"
+    }
+  ],
+  "lobsters": [
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "score": 23,
+      "comments": 7,
+      "tags": [
+        "ai",
+        "hardware",
+        "linux",
+        "mac"
+      ],
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+    },
+    {
+      "title": "How we sped up Forester by 10x",
+      "score": 23,
+      "comments": 6,
+      "tags": [
+        "ml",
+        "performance"
+      ],
+      "url": "https://www.forester-notes.org/K9UX/"
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "score": 18,
+      "comments": 4,
+      "tags": [
+        "ai",
+        "games"
+      ],
+      "url": "https://8e9f.github.io/amber_eye/"
+    },
+    {
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "score": 9,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "testing"
+      ],
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "score": 7,
+      "comments": 1,
+      "tags": [
+        "ai",
+        "math"
+      ],
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "title": "The Riemann Hypothesis for humans",
+      "score": 5,
+      "comments": 1,
+      "tags": [
+        "ai",
+        "math"
+      ],
+      "url": "https://arxiv.org/html/2612.03144v1"
+    },
+    {
+      "title": "Beyond the theorem economy",
+      "score": 2,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "math"
+      ],
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
+    },
+    {
+      "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+      "score": 2,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "compsci",
+        "pdf"
+      ],
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
+    },
+    {
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "score": 0,
+      "comments": 4,
+      "tags": [
+        "ai"
+      ],
+      "url": "https://blog.goose.love/posts/agents-md-benchmarks/"
+    }
+  ]
+}
