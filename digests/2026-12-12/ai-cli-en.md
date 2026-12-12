@@ -1,6 +1,6 @@
 # AI CLI Tools Community Digest 2026-12-12
 
-> Generated: 2026-12-11 16:14 UTC | Tools covered: 8
+> Generated: 2026-12-12 15:29 UTC | Tools covered: 8
 
 - [Claude Code](https://github.com/anthropics/claude-code)
 - [OpenAI Codex](https://github.com/openai/codex)
@@ -61,7 +61,7 @@
 <details>
 <summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
 
-⚠️ Summary generation failed.
+No activity in the last 24 hours.
 
 </details>
 

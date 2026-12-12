@@ -1,6 +1,6 @@
 # OpenClaw Ecosystem Digest 2026-12-12
 
-> Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-11 16:14 UTC
+> Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-12 15:29 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -63,14 +63,14 @@
 <details>
 <summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
 
-⚠️ Summary generation failed.
+No activity in the last 24 hours.
 
 </details>
 
 <details>
 <summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
 
-⚠️ Summary generation failed.
+No activity in the last 24 hours.
 
 </details>
 

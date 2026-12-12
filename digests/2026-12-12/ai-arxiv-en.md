@@ -1,6 +1,6 @@
 # ArXiv AI Research Digest 2026-12-12
 
-> Source: [ArXiv](https://arxiv.org/) (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-11 16:14 UTC
+> Source: [ArXiv](https://arxiv.org/) (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-12 15:29 UTC
 
 ---
 
