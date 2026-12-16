@@ -1,6 +1,6 @@
 # OpenClaw Ecosystem Digest 2026-12-16
 
-> Issues: 466 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-15 20:08 UTC
+> Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-16 12:11 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -105,7 +105,7 @@ No activity in the last 24 hours.
 <details>
 <summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
 
-⚠️ Summary generation failed.
+No activity in the last 24 hours.
 
 </details>
 

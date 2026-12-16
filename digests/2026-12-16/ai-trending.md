@@ -1,6 +1,6 @@
 # AI 开源趋势日报 2026-12-16
 
-> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-15 20:08 UTC
+> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-16 12:11 UTC
 
 ---
 

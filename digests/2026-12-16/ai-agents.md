@@ -1,6 +1,6 @@
 # OpenClaw 生态日报 2026-12-16
 
-> Issues: 466 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-15 20:08 UTC
+> Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-16 12:11 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -105,7 +105,7 @@
 <details>
 <summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
 
-⚠️ 摘要生成失败。
+过去24小时无活动。
 
 </details>
 
