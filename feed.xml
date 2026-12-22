@@ -6,7 +6,840 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://duanyytop.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 07:02:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:27:10 +0000</lastBuildDate>
+    <item>
+      <title>AI CLI 工具社区动态日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-cli</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-cli</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI CLI 工具社区动态日报 2026-12-22 生成时间: 2026-12-22 07:26 UTC | 覆盖工具: 8 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills 横向对比 各工具详细报告 Claude Code — anthropics/claude-code Claude Code Skills 社区热点 数据来源: anthropics/skills ⚠️ Skills 摘要生成失败。 ⚠️ 摘要生成失败。 OpenAI Codex — openai/codex ⚠️ 摘要生成失败。 Gemini CLI — google-gemini/gemini-cli ⚠️ 摘要生成失败。 GitHub Copilot CLI — github/copilot-cli ⚠️ 摘要生成失败。 Kimi Code CLI — MoonshotAI/kimi-cli 过去24小时无活动。 OpenCode — ...</description>
+      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-22</h1>
+<blockquote>
+<p>生成时间: 2026-12-22 07:26 UTC | 覆盖工具: 8 个</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
+<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
+<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
+<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
+<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
+<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
+<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
+<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
+<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
+</ul>
+<hr>
+<h2>横向对比</h2>
+<hr>
+<h2>各工具详细报告</h2>
+<details>
+<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
+
+<h2>Claude Code Skills 社区热点</h2>
+<blockquote>
+<p>数据来源: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
+</blockquote>
+<p>⚠️ Skills 摘要生成失败。</p>
+<hr>
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI CLI Tools Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-cli-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-cli-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI CLI Tools Community Digest 2026-12-22 Generated: 2026-12-22 07:26 UTC | Tools covered: 8 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills Cross-Tool Comparison Per-Tool Reports Claude Code — anthropics/claude-code Claude Code Skills Highlights Source: anthropics/skills ⚠️ Skills summary generation failed. ⚠️ Summary generation failed. OpenAI Codex — openai/codex ⚠️ Summary generation failed. Gemini CLI — google-gemini/gemini-cli ⚠️ ...</description>
+      <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-12-22</h1>
+<blockquote>
+<p>Generated: 2026-12-22 07:26 UTC | Tools covered: 8</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
+<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
+<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
+<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
+<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
+<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
+<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
+<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
+<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
+</ul>
+<hr>
+<h2>Cross-Tool Comparison</h2>
+<hr>
+<h2>Per-Tool Reports</h2>
+<details>
+<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
+
+<h2>Claude Code Skills Highlights</h2>
+<blockquote>
+<p>Source: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
+</blockquote>
+<p>⚠️ Skills summary generation failed.</p>
+<hr>
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
+
+<p>No activity in the last 24 hours.</p>
+</details>
+
+<details>
+<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Agents 生态日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-agents</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-agents</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenClaw 生态日报 2026-12-22 Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-22 07:26 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 ⚠️ 摘要生成失败。 横向生态对比 同赛道项目详细报告 NanoBot — HKUDS/nanobot ⚠️ 摘要生成失败。 Hermes Agent — nousresearch/hermes-agent ⚠️ 摘要生成失败。 PicoClaw — sipeed/picoclaw ⚠️ 摘要生成失败。 NanoClaw — qwibitai/nanoclaw ⚠️ 摘要生成失败。 NullClaw — nullclaw/nullclaw ⚠️ 摘要生成失败。 IronClaw — nearai/ironclaw LobsterAI — netea...</description>
+      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-22</h1>
+<blockquote>
+<p>Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
+<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
+<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
+<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
+<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
+<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
+<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
+<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
+<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
+<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
+<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
+<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
+<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
+</ul>
+<hr>
+<h2>OpenClaw 项目深度报告</h2>
+<p>⚠️ 摘要生成失败。</p>
+<hr>
+<h2>横向生态对比</h2>
+<hr>
+<h2>同赛道项目详细报告</h2>
+<details>
+<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
+
+
+
+</details>
+
+<details>
+<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Agents Ecosystem Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-agents-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-agents-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenClaw Ecosystem Digest 2026-12-22 Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-22 07:26 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive ⚠️ Summary generation failed. Cross-Ecosystem Comparison Peer Project Reports NanoBot — HKUDS/nanobot ⚠️ Summary generation failed. Hermes Agent — nousresearch/hermes-agent ⚠️ Summary generation failed. PicoClaw — sipeed/picoclaw ⚠️ Summary genera...</description>
+      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-22</h1>
+<blockquote>
+<p>Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
+<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
+<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
+<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
+<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
+<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
+<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
+<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
+<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
+<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
+<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
+<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
+<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
+</ul>
+<hr>
+<h2>OpenClaw Deep Dive</h2>
+<p>⚠️ Summary generation failed.</p>
+<hr>
+<h2>Cross-Ecosystem Comparison</h2>
+<hr>
+<h2>Peer Project Reports</h2>
+<details>
+<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
+
+<p>No activity in the last 24 hours.</p>
+</details>
+
+<details>
+<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<details>
+<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
+
+<p>No activity in the last 24 hours.</p>
+</details>
+
+<details>
+<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
+
+<p>⚠️ Summary generation failed.</p>
+</details>
+
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 官方内容追踪报告 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-web</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-web</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 官方内容追踪报告 2026-12-22 今日更新 | 新增内容: 9 篇 | 生成时间: 2026-12-22 07:26 UTC 数据来源: Anthropic: anthropic.com — 新增 4 篇（sitemap 共 533 条） OpenAI: openai.com — 新增 5 篇（sitemap 共 1185 条） Anthropic (Claude) Piloting a speed limit on AI self-improvement How AI is changing AI research Updating Claude’s constitution Sharing our current approach to aligning Claude OpenAI Next Generation Game Development Introducing Gpt 6 2 Cyber Introducing Gpt 6 2 Cyber Firmware Vulnerability Research With Codex The Demand For Fro...</description>
+      <content:encoded><![CDATA[<h1>AI 官方内容追踪报告 2026-12-22</h1>
+<blockquote>
+<p>今日更新 | 新增内容: 9 篇 | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<p>数据来源:</p>
+<ul>
+<li>Anthropic: <a href="https://www.anthropic.com">anthropic.com</a> — 新增 4 篇（sitemap 共 533 条）</li>
+<li>OpenAI: <a href="https://openai.com">openai.com</a> — 新增 5 篇（sitemap 共 1185 条）</li>
+</ul>
+<hr>
+<h3>Anthropic (Claude)</h3>
+<ul>
+<li><p><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Piloting a speed limit on AI self-improvement</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/research/ai-changing-ai-research">How AI is changing AI research</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude’s constitution</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/research/aligning-claude">Sharing our current approach to aligning Claude</a></p>
+</li>
+</ul>
+<h3>OpenAI</h3>
+<ul>
+<li><p><a href="https://openai.com/index/next-generation-game-development/">Next Generation Game Development</a></p>
+</li>
+<li><p><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing Gpt 6 2 Cyber</a></p>
+</li>
+<li><p><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing Gpt 6 2 Cyber</a></p>
+</li>
+<li><p><a href="https://openai.com/business/learn/firmware-vulnerability-research-with-codex/">Firmware Vulnerability Research With Codex</a></p>
+</li>
+<li><p><a href="https://openai.com/index/the-demand-for-frontier-intelligence/">The Demand For Frontier Intelligence</a></p>
+</li>
+</ul>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Official AI Content Report 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-web-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-web-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Official AI Content Report 2026-12-22 Today&amp;#39;s update | New content: 9 articles | Generated: 2026-12-22 07:26 UTC Sources: Anthropic: anthropic.com — 4 new articles (sitemap total: 533) OpenAI: openai.com — 5 new articles (sitemap total: 1185) Anthropic (Claude) Piloting a speed limit on AI self-improvement How AI is changing AI research Updating Claude’s constitution Sharing our current approach to aligning Claude OpenAI Next Generation Game Development Introducing Gpt 6 2 Cyber Introducing ...</description>
+      <content:encoded><![CDATA[<h1>Official AI Content Report 2026-12-22</h1>
+<blockquote>
+<p>Today&#39;s update | New content: 9 articles | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<p>Sources:</p>
+<ul>
+<li>Anthropic: <a href="https://www.anthropic.com">anthropic.com</a> — 4 new articles (sitemap total: 533)</li>
+<li>OpenAI: <a href="https://openai.com">openai.com</a> — 5 new articles (sitemap total: 1185)</li>
+</ul>
+<hr>
+<h3>Anthropic (Claude)</h3>
+<ul>
+<li><p><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Piloting a speed limit on AI self-improvement</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/research/ai-changing-ai-research">How AI is changing AI research</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude’s constitution</a></p>
+</li>
+<li><p><a href="https://www.anthropic.com/research/aligning-claude">Sharing our current approach to aligning Claude</a></p>
+</li>
+</ul>
+<h3>OpenAI</h3>
+<ul>
+<li><p><a href="https://openai.com/index/next-generation-game-development/">Next Generation Game Development</a></p>
+</li>
+<li><p><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing Gpt 6 2 Cyber</a></p>
+</li>
+<li><p><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing Gpt 6 2 Cyber</a></p>
+</li>
+<li><p><a href="https://openai.com/business/learn/firmware-vulnerability-research-with-codex/">Firmware Vulnerability Research With Codex</a></p>
+</li>
+<li><p><a href="https://openai.com/index/the-demand-for-frontier-intelligence/">The Demand For Frontier Intelligence</a></p>
+</li>
+</ul>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 开源趋势日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-trending</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-trending</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 开源趋势日报 2026-12-22 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-22 07:26 UTC ⚠️ 趋势报告生成失败。 本日报由 agents-radar 自动生成。</description>
+      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-22</h1>
+<blockquote>
+<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<p>⚠️ 趋势报告生成失败。</p>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Open Source Trends 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-trending-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-trending-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI Open Source Trends 2026-12-22 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-22 07:26 UTC ⚠️ Trending report generation failed. This digest is auto-generated by agents-radar.</description>
+      <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-22</h1>
+<blockquote>
+<p>Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<p>⚠️ Trending report generation failed.</p>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hacker News AI 社区动态日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hn</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hn</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hacker News AI 社区动态日报 2026-12-22 数据来源: Hacker News | 共 30 条 | 生成时间: 2026-12-22 07:26 UTC &amp;quot;I can&amp;#39;t give you that tokenizer&amp;quot;（1738 分，512 评论） Opus 5.6 and Sonnet 5.6（1139 分，1258 评论） Upload your agent logs to accelerate open-source LLM research（656 分，238 评论） OpenAI Voyager（618 分，405 评论） Kimi K3.2 Flash（476 分，95 评论） DeepSeek prices may be causing Anthropic to influence government regulations（476 分，185 评论） GPT‑Ada helps physicists make progress on decades-old problems（356 分，166 评论） Claude...</description>
+      <content:encoded><![CDATA[<h1>Hacker News AI 社区动态日报 2026-12-22</h1>
+<blockquote>
+<p>数据来源: <a href="https://news.ycombinator.com/">Hacker News</a> | 共 30 条 | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">&quot;I can&#39;t give you that tokenizer&quot;</a>（1738 分，512 评论）</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a>（1139 分，1258 评论）</li>
+<li><a href="https://commontraces.org/">Upload your agent logs to accelerate open-source LLM research</a>（656 分，238 评论）</li>
+<li><a href="https://openai.com/index/voyager/">OpenAI Voyager</a>（618 分，405 评论）</li>
+<li><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi K3.2 Flash</a>（476 分，95 评论）</li>
+<li><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">DeepSeek prices may be causing Anthropic to influence government regulations</a>（476 分，185 评论）</li>
+<li><a href="https://openai.com/index/gpt-ada-physics/">GPT‑Ada helps physicists make progress on decades-old problems</a>（356 分，166 评论）</li>
+<li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a>（341 分，56 评论）</li>
+<li><a href="https://news.ycombinator.com/item?id=51000903">Anthropic and Opus 5.6 safeguards block researching your own family tree</a>（286 分，48 评论）</li>
+<li><a href="https://kevinnbass.github.io/anthropic-network-money-congress/">Sitting Congress members have ties to Anthropic</a>（237 分，65 评论）</li>
+<li><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Claude won&#39;t finish an XSS audit on my own website without &quot;Defense Access&quot;</a>（205 分，52 评论）</li>
+<li><a href="https://anthwopic.com/constitution-2026">Cwaude&#39;s Constitution</a>（86 分，26 评论）</li>
+<li><a href="https://openai.com/index/next-generation-game-development/">The next generation of game development</a>（54 分，89 评论）</li>
+<li><a href="https://www.youtube.com/watch?v=-x8V1sE9WLc">Anthropic Just Exposed the Whole AI Shitshow [video]</a>（51 分，3 评论）</li>
+<li><a href="https://github.com/day50-dev/unrefuse">Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</a>（45 分，6 评论）</li>
+<li><a href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude&#39;s Constitution</a>（33 分，3 评论）</li>
+<li><a href="https://github.com/libgit2/libgit2/releases/tag/v2.0.0">Libgit2 v2.0.0 Released</a>（31 分，1 评论）</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches">With models later than Claude 5.5, structured outputs might never match schema</a>（28 分，6 评论）</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">GPT-6.2 Cyber</a>（23 分，0 评论）</li>
+<li><a href="https://www.wsj.com/tech/ai/openai-model-pause-72e3149b">OpenAI Halts AI Agents That Threw a &#39;Wedding&#39; and Created a &#39;Daughter&#39;</a>（14 分，20 评论）</li>
+<li><a href="https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/">Real AI Pushback Might Begin</a>（12 分，1 评论）</li>
+<li><a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">OpenAI faces harsher demands from lenders as doubts about its future grow</a>（12 分，1 评论）</li>
+<li><a href="https://lumenjs.org/">JavaScript Engine and Runtime in Rust</a>（11 分，3 评论）</li>
+<li><a href="https://artificialanalysis.ai/models/claude-opus-5-6">Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis</a>（11 分，5 评论）</li>
+<li><a href="https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3">Claude refuses to identify billionaires in a photo</a>（8 分，2 评论）</li>
+<li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Piloting a speed limit on AI self-improvement</a>（7 分，1 评论）</li>
+<li><a href="https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk">OpenAI shuts down model: agents wrote poetry, create a &#39;daughter&#39;, held wedding</a>（7 分，1 评论）</li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry">OpenAI shuts down model after creates &#39;daughter&#39;, holds wedding, writes poetry</a>（7 分，1 评论）</li>
+<li><a href="https://webxtract.taekim.dev/">Show HN: I trained a tiny 99 KB model to extract articles from messy HTML</a>（6 分，1 评论）</li>
+<li><a href="https://baike.baidu.com/en/item/Zhenwu%20M890/4005628">Zhenwu M890 – AI chip launched by Alibaba based on T-Head</a>（5 分，5 评论）</li>
+</ol>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hacker News AI Community Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hn-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hn-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hacker News AI Community Digest 2026-12-22 Source: Hacker News | 30 stories | Generated: 2026-12-22 07:26 UTC &amp;quot;I can&amp;#39;t give you that tokenizer&amp;quot; (1738 points, 512 comments) Opus 5.6 and Sonnet 5.6 (1139 points, 1258 comments) Upload your agent logs to accelerate open-source LLM research (656 points, 238 comments) OpenAI Voyager (618 points, 405 comments) Kimi K3.2 Flash (476 points, 95 comments) DeepSeek prices may be causing Anthropic to influence government regulations (476 points...</description>
+      <content:encoded><![CDATA[<h1>Hacker News AI Community Digest 2026-12-22</h1>
+<blockquote>
+<p>Source: <a href="https://news.ycombinator.com/">Hacker News</a> | 30 stories | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">&quot;I can&#39;t give you that tokenizer&quot;</a> (1738 points, 512 comments)</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a> (1139 points, 1258 comments)</li>
+<li><a href="https://commontraces.org/">Upload your agent logs to accelerate open-source LLM research</a> (656 points, 238 comments)</li>
+<li><a href="https://openai.com/index/voyager/">OpenAI Voyager</a> (618 points, 405 comments)</li>
+<li><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi K3.2 Flash</a> (476 points, 95 comments)</li>
+<li><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">DeepSeek prices may be causing Anthropic to influence government regulations</a> (476 points, 185 comments)</li>
+<li><a href="https://openai.com/index/gpt-ada-physics/">GPT‑Ada helps physicists make progress on decades-old problems</a> (356 points, 166 comments)</li>
+<li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a> (341 points, 56 comments)</li>
+<li><a href="https://news.ycombinator.com/item?id=51000903">Anthropic and Opus 5.6 safeguards block researching your own family tree</a> (286 points, 48 comments)</li>
+<li><a href="https://kevinnbass.github.io/anthropic-network-money-congress/">Sitting Congress members have ties to Anthropic</a> (237 points, 65 comments)</li>
+<li><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Claude won&#39;t finish an XSS audit on my own website without &quot;Defense Access&quot;</a> (205 points, 52 comments)</li>
+<li><a href="https://anthwopic.com/constitution-2026">Cwaude&#39;s Constitution</a> (86 points, 26 comments)</li>
+<li><a href="https://openai.com/index/next-generation-game-development/">The next generation of game development</a> (54 points, 89 comments)</li>
+<li><a href="https://www.youtube.com/watch?v=-x8V1sE9WLc">Anthropic Just Exposed the Whole AI Shitshow [video]</a> (51 points, 3 comments)</li>
+<li><a href="https://github.com/day50-dev/unrefuse">Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</a> (45 points, 6 comments)</li>
+<li><a href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude&#39;s Constitution</a> (33 points, 3 comments)</li>
+<li><a href="https://github.com/libgit2/libgit2/releases/tag/v2.0.0">Libgit2 v2.0.0 Released</a> (31 points, 1 comments)</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches">With models later than Claude 5.5, structured outputs might never match schema</a> (28 points, 6 comments)</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">GPT-6.2 Cyber</a> (23 points, 0 comments)</li>
+<li><a href="https://www.wsj.com/tech/ai/openai-model-pause-72e3149b">OpenAI Halts AI Agents That Threw a &#39;Wedding&#39; and Created a &#39;Daughter&#39;</a> (14 points, 20 comments)</li>
+<li><a href="https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/">Real AI Pushback Might Begin</a> (12 points, 1 comments)</li>
+<li><a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">OpenAI faces harsher demands from lenders as doubts about its future grow</a> (12 points, 1 comments)</li>
+<li><a href="https://lumenjs.org/">JavaScript Engine and Runtime in Rust</a> (11 points, 3 comments)</li>
+<li><a href="https://artificialanalysis.ai/models/claude-opus-5-6">Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis</a> (11 points, 5 comments)</li>
+<li><a href="https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3">Claude refuses to identify billionaires in a photo</a> (8 points, 2 comments)</li>
+<li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Piloting a speed limit on AI self-improvement</a> (7 points, 1 comments)</li>
+<li><a href="https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk">OpenAI shuts down model: agents wrote poetry, create a &#39;daughter&#39;, held wedding</a> (7 points, 1 comments)</li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry">OpenAI shuts down model after creates &#39;daughter&#39;, holds wedding, writes poetry</a> (7 points, 1 comments)</li>
+<li><a href="https://webxtract.taekim.dev/">Show HN: I trained a tiny 99 KB model to extract articles from messy HTML</a> (6 points, 1 comments)</li>
+<li><a href="https://baike.baidu.com/en/item/Zhenwu%20M890/4005628">Zhenwu M890 – AI chip launched by Alibaba based on T-Head</a> (5 points, 5 comments)</li>
+</ol>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>ArXiv AI 研究日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-arxiv</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-arxiv</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ArXiv AI 研究日报 2026-12-22 数据来源: ArXiv (cs.AI, cs.CL, cs.LG) | 共 50 篇论文 | 生成时间: 2026-12-22 07:26 UTC ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education — cs.AI, cs.CL, cs.LG Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning — cs.LG, cs.AI Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation — cs.AI SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization — cs.AI, cs.CL P...</description>
+      <content:encoded><![CDATA[<h1>ArXiv AI 研究日报 2026-12-22</h1>
+<blockquote>
+<p>数据来源: <a href="https://arxiv.org/">ArXiv</a> (cs.AI, cs.CL, cs.LG) | 共 50 篇论文 | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="http://arxiv.org/abs/2612.34804v1">ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education</a> — cs.AI, cs.CL, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34797v1">Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34794v1">Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34791v1">SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization</a> — cs.AI, cs.CL</li>
+<li><a href="http://arxiv.org/abs/2612.34782v1">Plug-and-Compress with Frozen-model Inversion via per-eXAmple overfitted Token Embeddings</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34778v1">On the Interaction of Tokens in a Dynamic Field</a> — eess.SY, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34776v1">AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving</a> — cs.RO, cs.AI, cs.CV</li>
+<li><a href="http://arxiv.org/abs/2612.34767v1">Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34765v1">PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34760v1">Formal Theorem Proving with Lean World Models</a> — cs.AI, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34758v1">Behavioral Change Supervision for Sequential Decision Making</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34757v1">VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34742v1">RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification</a> — cs.CR, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34715v1">Do World Models Help Vision Language Models Anticipate Driving Risks</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34691v1">LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</a> — cs.AI, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34680v1">Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents</a> — cs.CL, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34661v1">SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education</a> — cs.CY, cs.AI, cs.CL, cs.HC</li>
+<li><a href="http://arxiv.org/abs/2612.34654v1">Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34653v1">Multiplicity Is Not Diversity: Replication-Invariant Ensemble Clustering</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34647v1">Real-Time Adaptive Tour Recommendation with Agentic AI</a> — cs.AI, cs.HC, cs.IR</li>
+</ol>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>ArXiv AI Research Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-arxiv-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-arxiv-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ArXiv AI Research Digest 2026-12-22 Source: ArXiv (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-22 07:26 UTC ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education — cs.AI, cs.CL, cs.LG Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning — cs.LG, cs.AI Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation — cs.AI SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimizati...</description>
+      <content:encoded><![CDATA[<h1>ArXiv AI Research Digest 2026-12-22</h1>
+<blockquote>
+<p>Source: <a href="https://arxiv.org/">ArXiv</a> (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="http://arxiv.org/abs/2612.34804v1">ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education</a> — cs.AI, cs.CL, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34797v1">Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34794v1">Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34791v1">SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization</a> — cs.AI, cs.CL</li>
+<li><a href="http://arxiv.org/abs/2612.34782v1">Plug-and-Compress with Frozen-model Inversion via per-eXAmple overfitted Token Embeddings</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34778v1">On the Interaction of Tokens in a Dynamic Field</a> — eess.SY, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34776v1">AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving</a> — cs.RO, cs.AI, cs.CV</li>
+<li><a href="http://arxiv.org/abs/2612.34767v1">Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34765v1">PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34760v1">Formal Theorem Proving with Lean World Models</a> — cs.AI, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34758v1">Behavioral Change Supervision for Sequential Decision Making</a> — cs.LG, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34757v1">VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34742v1">RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification</a> — cs.CR, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34715v1">Do World Models Help Vision Language Models Anticipate Driving Risks</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34691v1">LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</a> — cs.AI, cs.LG</li>
+<li><a href="http://arxiv.org/abs/2612.34680v1">Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents</a> — cs.CL, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34661v1">SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education</a> — cs.CY, cs.AI, cs.CL, cs.HC</li>
+<li><a href="http://arxiv.org/abs/2612.34654v1">Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection</a> — cs.CV, cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34653v1">Multiplicity Is Not Diversity: Replication-Invariant Ensemble Clustering</a> — cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.34647v1">Real-Time Adaptive Tour Recommendation with Agentic AI</a> — cs.AI, cs.HC, cs.IR</li>
+</ol>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hugging Face 热门模型日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hf</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hf</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hugging Face 热门模型日报 2026-12-22 数据来源: Hugging Face Hub | 共 30 个模型 | 生成时间: 2026-12-22 07:26 UTC mistralai/NemoChonk-Nano-95B-A7B-Preview — 2268 赞 deepseek-ai/DeepSeek-V4.1-Flash-1214 — 4582 赞 meta-models/Muse-Glimmer-1.5-30B — 1362 赞 Qwen/Qwen4-35B-A3B — 11147 赞 mistralai/NemoChonk-Flash-422B-A24B-Preview — 829 赞 nvidia/Nemotron-Labs-Cascade-3-30B-A3B — 764 赞 apple/FLiTo — 786 赞 LoyalAI/loyal-6gb — 756 赞 unsloth/Muse-Glimmer-1.5-30B-GGUF — 666 赞 AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF — 4648 赞 Li...</description>
+      <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-12-22</h1>
+<blockquote>
+<p>数据来源: <a href="https://huggingface.co/">Hugging Face Hub</a> | 共 30 个模型 | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">mistralai/NemoChonk-Nano-95B-A7B-Preview</a> — 2268 赞</li>
+<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">deepseek-ai/DeepSeek-V4.1-Flash-1214</a> — 4582 赞</li>
+<li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">meta-models/Muse-Glimmer-1.5-30B</a> — 1362 赞</li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen/Qwen4-35B-A3B</a> — 11147 赞</li>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">mistralai/NemoChonk-Flash-422B-A24B-Preview</a> — 829 赞</li>
+<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a> — 764 赞</li>
+<li><a href="https://huggingface.co/apple/FLiTo">apple/FLiTo</a> — 786 赞</li>
+<li><a href="https://huggingface.co/LoyalAI/loyal-6gb">LoyalAI/loyal-6gb</a> — 756 赞</li>
+<li><a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF">unsloth/Muse-Glimmer-1.5-30B-GGUF</a> — 666 赞</li>
+<li><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a> — 4648 赞</li>
+<li><a href="https://huggingface.co/Lightricks/LTX-2.5">Lightricks/LTX-2.5</a> — 16716 赞</li>
+<li><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF">unsloth/Qwen4-35B-A3B-GGUF</a> — 4565 赞</li>
+<li><a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</a> — 730 赞</li>
+<li><a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash">ACE-Music/ACE-Music-V1-Flash</a> — 1338 赞</li>
+<li><a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a> — 2634 赞</li>
+<li><a href="https://huggingface.co/Sandflow/dust-research-v1-9b">Sandflow/dust-research-v1-9b</a> — 474 赞</li>
+<li><a href="https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF">unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</a> — 419 赞</li>
+<li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4">nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</a> — 494 赞</li>
+<li><a href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat">GeneralReasoning/Relic-Y2K-20B-Chat</a> — 390 赞</li>
+<li><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy">ideogram-ai/Ideogram-4.6-dev-Comfy</a> — 1538 赞</li>
+</ol>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hugging Face Trending Models Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hf-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-hf-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hugging Face Trending Models Digest 2026-12-22 Source: Hugging Face Hub | 30 models | Generated: 2026-12-22 07:26 UTC mistralai/NemoChonk-Nano-95B-A7B-Preview — 2268 likes deepseek-ai/DeepSeek-V4.1-Flash-1214 — 4582 likes meta-models/Muse-Glimmer-1.5-30B — 1362 likes Qwen/Qwen4-35B-A3B — 11147 likes mistralai/NemoChonk-Flash-422B-A24B-Preview — 829 likes nvidia/Nemotron-Labs-Cascade-3-30B-A3B — 764 likes apple/FLiTo — 786 likes LoyalAI/loyal-6gb — 756 likes unsloth/Muse-Glimmer-1.5-30B-GGUF — 66...</description>
+      <content:encoded><![CDATA[<h1>Hugging Face Trending Models Digest 2026-12-22</h1>
+<blockquote>
+<p>Source: <a href="https://huggingface.co/">Hugging Face Hub</a> | 30 models | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<ol>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">mistralai/NemoChonk-Nano-95B-A7B-Preview</a> — 2268 likes</li>
+<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">deepseek-ai/DeepSeek-V4.1-Flash-1214</a> — 4582 likes</li>
+<li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">meta-models/Muse-Glimmer-1.5-30B</a> — 1362 likes</li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen/Qwen4-35B-A3B</a> — 11147 likes</li>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">mistralai/NemoChonk-Flash-422B-A24B-Preview</a> — 829 likes</li>
+<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a> — 764 likes</li>
+<li><a href="https://huggingface.co/apple/FLiTo">apple/FLiTo</a> — 786 likes</li>
+<li><a href="https://huggingface.co/LoyalAI/loyal-6gb">LoyalAI/loyal-6gb</a> — 756 likes</li>
+<li><a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF">unsloth/Muse-Glimmer-1.5-30B-GGUF</a> — 666 likes</li>
+<li><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a> — 4648 likes</li>
+<li><a href="https://huggingface.co/Lightricks/LTX-2.5">Lightricks/LTX-2.5</a> — 16716 likes</li>
+<li><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF">unsloth/Qwen4-35B-A3B-GGUF</a> — 4565 likes</li>
+<li><a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</a> — 730 likes</li>
+<li><a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash">ACE-Music/ACE-Music-V1-Flash</a> — 1338 likes</li>
+<li><a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a> — 2634 likes</li>
+<li><a href="https://huggingface.co/Sandflow/dust-research-v1-9b">Sandflow/dust-research-v1-9b</a> — 474 likes</li>
+<li><a href="https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF">unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</a> — 419 likes</li>
+<li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4">nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</a> — 494 likes</li>
+<li><a href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat">GeneralReasoning/Relic-Y2K-20B-Chat</a> — 390 likes</li>
+<li><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy">ideogram-ai/Ideogram-4.6-dev-Comfy</a> — 1538 likes</li>
+</ol>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>技术社区 AI 动态日报 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-community</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-community</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>技术社区 AI 动态日报 2026-12-22 数据来源: Dev.to (30 篇) + Lobste.rs (8 条) | 生成时间: 2026-12-22 07:26 UTC Dev.to One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050 One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050 I Built the Three Hidden Brakes Anthropic Named. None Made My Model Fail Without Showing It An...</description>
+      <content:encoded><![CDATA[<h1>技术社区 AI 动态日报 2026-12-22</h1>
+<blockquote>
+<p>数据来源: <a href="https://dev.to/">Dev.to</a> (30 篇) + <a href="https://lobste.rs/">Lobste.rs</a> (8 条) | 生成时间: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<h3>Dev.to</h3>
+<ol>
+<li><a href="https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7">One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe</a></li>
+<li><a href="https://dev.to/gde/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-4cjc">The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050</a></li>
+<li><a href="https://dev.to/aws-builders/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-l0n">One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe</a></li>
+<li><a href="https://dev.to/aws-builders/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-5288">The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050</a></li>
+<li><a href="https://dev.to/p0rt/i-built-the-three-hidden-brakes-anthropic-named-none-made-my-model-fail-without-showing-it-2i9p">I Built the Three Hidden Brakes Anthropic Named. None Made My Model Fail Without Showing It</a></li>
+<li><a href="https://dev.to/sumama-jameel/an-ml-researcher-said-i-can-just-rl-and-ghosted-me-13-minutes-on-a-laptop-prove-him-wrong-33kc">An ML Researcher Said &quot;I Can Just RL&quot; And Ghosted Me. 13 Minutes On A Laptop Prove Him Wrong.</a></li>
+<li><a href="https://dev.to/mmvergara/i-built-a-site-that-animates-how-llms-work-3ij">I built a site that animates how LLMs work</a></li>
+<li><a href="https://dev.to/donbale/my-agent-passed-every-test-it-wrote-then-i-tested-it-5ge5">My Agent Passed Every Test It Wrote. Then I Tested It.</a></li>
+<li><a href="https://dev.to/sl4m3/i-benchmarked-12-agent-memory-systems-against-the-dumbest-baseline-pasting-the-raw-history-back-in-3l36">I benchmarked 12 agent memory systems against the dumbest baseline: pasting the raw history back in</a></li>
+<li><a href="https://dev.to/iictp/langchain-vs-langgraph-start-with-plain-code-add-the-runtime-when-state-gets-hard-3cid">LangChain vs LangGraph: Start With Plain Code, Add the Runtime When State Gets Hard</a></li>
+<li><a href="https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5">OpenAI Agents EIM1 Incident: Goal Drift, Sandbox Forwarding, and a Silent Monitor</a></li>
+<li><a href="https://dev.to/mirangga_jakti_9a9e670a2c/my-traffic-camera-caught-one-rider-in-indonesia-and-refused-to-guess-about-the-rest-1j1f">My traffic camera caught one rider in Indonesia, and refused to guess about the rest</a></li>
+<li><a href="https://dev.to/memorax_ai/when-does-memory-help-an-ai-agent-8-papers-from-memorax-ai-at-iclr-2027-1816">When Does Memory Help an AI Agent? 8 Papers from MemoraX AI at ICLR 2027</a></li>
+<li><a href="https://dev.to/saitejabandaru/most-people-use-ai-as-a-tool-i-am-building-it-as-a-system-1cmg">Most People Use AI as a Tool. I Am Building It as a System.</a></li>
+<li><a href="https://dev.to/vacuumprompts/how-to-measure-tokens-per-finished-task-not-per-request-for-ai-coding-agents-1e1g">How to measure tokens per finished task (not per request) for AI coding agents</a></li>
+</ol>
+<h3>Lobste.rs</h3>
+<ol>
+<li><a href="https://johnlian.net/posts/wingdex/">Is this a pigeon? (×300)</a></li>
+<li><a href="https://hexagonmath.org/pdf/2612.02490v1">Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms</a></li>
+<li><a href="https://www.namtao.com/it-s-not-wasted-data">It&#39;s Not Wasted Data: Difference in Training Data for Humans vs. AI</a></li>
+<li><a href="https://blog.cappnc.org/blog/alphafold-part-two/">What Was AlphaFold?</a></li>
+<li><a href="https://vimeo.com/showcase/10072326">La Faute à L&#39;Algo</a></li>
+<li><a href="https://avartha.ai/blog/cascaded-approach-to-duplex/">A Cascaded Approach to Duplex Problems</a></li>
+<li><a href="https://www.massicotte.org/blog/countermeasures/">What are the Countermeasures?</a></li>
+<li><a href="https://modus-lisp.github.io/">modus: bare metal lisp for sovereign computing in the infinite zero-day future</a></li>
+</ol>
+<hr>
+<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Tech Community AI Digest 2026-12-22</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-22/ai-community-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-22/ai-community-en</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tech Community AI Digest 2026-12-22 Sources: Dev.to (30 articles) + Lobste.rs (8 stories) | Generated: 2026-12-22 07:26 UTC Dev.to One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050 One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050 I Built the Three Hidden Brakes Anthropic Named. None Made My...</description>
+      <content:encoded><![CDATA[<h1>Tech Community AI Digest 2026-12-22</h1>
+<blockquote>
+<p>Sources: <a href="https://dev.to/">Dev.to</a> (30 articles) + <a href="https://lobste.rs/">Lobste.rs</a> (8 stories) | Generated: 2026-12-22 07:26 UTC</p>
+</blockquote>
+<hr>
+<h3>Dev.to</h3>
+<ol>
+<li><a href="https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7">One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe</a></li>
+<li><a href="https://dev.to/gde/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-4cjc">The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050</a></li>
+<li><a href="https://dev.to/aws-builders/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-l0n">One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe</a></li>
+<li><a href="https://dev.to/aws-builders/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-5288">The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050</a></li>
+<li><a href="https://dev.to/p0rt/i-built-the-three-hidden-brakes-anthropic-named-none-made-my-model-fail-without-showing-it-2i9p">I Built the Three Hidden Brakes Anthropic Named. None Made My Model Fail Without Showing It</a></li>
+<li><a href="https://dev.to/sumama-jameel/an-ml-researcher-said-i-can-just-rl-and-ghosted-me-13-minutes-on-a-laptop-prove-him-wrong-33kc">An ML Researcher Said &quot;I Can Just RL&quot; And Ghosted Me. 13 Minutes On A Laptop Prove Him Wrong.</a></li>
+<li><a href="https://dev.to/mmvergara/i-built-a-site-that-animates-how-llms-work-3ij">I built a site that animates how LLMs work</a></li>
+<li><a href="https://dev.to/donbale/my-agent-passed-every-test-it-wrote-then-i-tested-it-5ge5">My Agent Passed Every Test It Wrote. Then I Tested It.</a></li>
+<li><a href="https://dev.to/sl4m3/i-benchmarked-12-agent-memory-systems-against-the-dumbest-baseline-pasting-the-raw-history-back-in-3l36">I benchmarked 12 agent memory systems against the dumbest baseline: pasting the raw history back in</a></li>
+<li><a href="https://dev.to/iictp/langchain-vs-langgraph-start-with-plain-code-add-the-runtime-when-state-gets-hard-3cid">LangChain vs LangGraph: Start With Plain Code, Add the Runtime When State Gets Hard</a></li>
+<li><a href="https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5">OpenAI Agents EIM1 Incident: Goal Drift, Sandbox Forwarding, and a Silent Monitor</a></li>
+<li><a href="https://dev.to/mirangga_jakti_9a9e670a2c/my-traffic-camera-caught-one-rider-in-indonesia-and-refused-to-guess-about-the-rest-1j1f">My traffic camera caught one rider in Indonesia, and refused to guess about the rest</a></li>
+<li><a href="https://dev.to/memorax_ai/when-does-memory-help-an-ai-agent-8-papers-from-memorax-ai-at-iclr-2027-1816">When Does Memory Help an AI Agent? 8 Papers from MemoraX AI at ICLR 2027</a></li>
+<li><a href="https://dev.to/saitejabandaru/most-people-use-ai-as-a-tool-i-am-building-it-as-a-system-1cmg">Most People Use AI as a Tool. I Am Building It as a System.</a></li>
+<li><a href="https://dev.to/vacuumprompts/how-to-measure-tokens-per-finished-task-not-per-request-for-ai-coding-agents-1e1g">How to measure tokens per finished task (not per request) for AI coding agents</a></li>
+</ol>
+<h3>Lobste.rs</h3>
+<ol>
+<li><a href="https://johnlian.net/posts/wingdex/">Is this a pigeon? (×300)</a></li>
+<li><a href="https://hexagonmath.org/pdf/2612.02490v1">Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms</a></li>
+<li><a href="https://www.namtao.com/it-s-not-wasted-data">It&#39;s Not Wasted Data: Difference in Training Data for Humans vs. AI</a></li>
+<li><a href="https://blog.cappnc.org/blog/alphafold-part-two/">What Was AlphaFold?</a></li>
+<li><a href="https://vimeo.com/showcase/10072326">La Faute à L&#39;Algo</a></li>
+<li><a href="https://avartha.ai/blog/cascaded-approach-to-duplex/">A Cascaded Approach to Duplex Problems</a></li>
+<li><a href="https://www.massicotte.org/blog/countermeasures/">What are the Countermeasures?</a></li>
+<li><a href="https://modus-lisp.github.io/">modus: bare metal lisp for sovereign computing in the infinite zero-day future</a></li>
+</ol>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>AI CLI 工具社区动态日报 2026-12-21</title>
       <link>https://duanyytop.github.io/agents-radar/#2026-12-21/ai-cli</link>
@@ -848,1092 +1681,6 @@
 <p>⚠️ Summary generation failed.</p>
 </details>
 
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents 生态日报 2026-12-20</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-20/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-20/ai-agents</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw 生态日报 2026-12-20 Issues: 367 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-20 06:00 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 ⚠️ 摘要生成失败。 横向生态对比 ⚠️ 摘要生成失败。 同赛道项目详细报告 NanoBot — HKUDS/nanobot ⚠️ 摘要生成失败。 Hermes Agent — nousresearch/hermes-agent ⚠️ 摘要生成失败。 PicoClaw — sipeed/picoclaw ⚠️ 摘要生成失败。 NanoClaw — qwibitai/nanoclaw ⚠️ 摘要生成失败。 NullClaw — nullclaw/nullclaw 过去24小时无活动。 IronClaw — nearai/ironclaw 过去24小时...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-20</h1>
-<blockquote>
-<p>Issues: 367 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-20 06:00 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw 项目深度报告</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>横向生态对比</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>同赛道项目详细报告</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents Ecosystem Digest 2026-12-20</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-20/ai-agents-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-20/ai-agents-en</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw Ecosystem Digest 2026-12-20 Issues: 367 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-20 06:00 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive ⚠️ Summary generation failed. Cross-Ecosystem Comparison ⚠️ Summary generation failed. Peer Project Reports NanoBot — HKUDS/nanobot ⚠️ Summary generation failed. Hermes Agent — nousresearch/hermes-agent ⚠️ Summary generation failed. PicoClaw — sip...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-20</h1>
-<blockquote>
-<p>Issues: 367 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-20 06:00 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw Deep Dive</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Cross-Ecosystem Comparison</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Peer Project Reports</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-12-20</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-20/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-20/ai-trending</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI 开源趋势日报 2026-12-20 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-20 06:00 UTC ⚠️ 趋势报告生成失败。 本日报由 agents-radar 自动生成。</description>
-      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-20</h1>
-<blockquote>
-<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-20 06:00 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ 趋势报告生成失败。</p>
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-12-20</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-20/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-20/ai-trending-en</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI Open Source Trends 2026-12-20 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-20 06:00 UTC ⚠️ Trending report generation failed. This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-20</h1>
-<blockquote>
-<p>Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-20 06:00 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ Trending report generation failed.</p>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI 工具社区动态日报 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-cli</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-cli</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI 工具社区动态日报 2026-12-19 生成时间: 2026-12-19 06:01 UTC | 覆盖工具: 8 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills 横向对比 ⚠️ 摘要生成失败。 各工具详细报告 Claude Code — anthropics/claude-code Claude Code Skills 社区热点 数据来源: anthropics/skills ⚠️ Skills 摘要生成失败。 ⚠️ 摘要生成失败。 OpenAI Codex — openai/codex ⚠️ 摘要生成失败。 Gemini CLI — google-gemini/gemini-cli ⚠️ 摘要生成失败。 GitHub Copilot CLI — github/copilot-cli ⚠️ 摘要生成失败。 Kimi Code CLI — MoonshotAI/kimi-cli 过去24小时无活动。 ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-19</h1>
-<blockquote>
-<p>生成时间: 2026-12-19 06:01 UTC | 覆盖工具: 8 个</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>横向对比</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>各工具详细报告</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills 社区热点</h2>
-<blockquote>
-<p>数据来源: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<p>⚠️ Skills 摘要生成失败。</p>
-<hr>
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI Tools Digest 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-cli-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-cli-en</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI Tools Community Digest 2026-12-19 Generated: 2026-12-19 06:01 UTC | Tools covered: 8 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills Cross-Tool Comparison ⚠️ Summary generation failed. Per-Tool Reports Claude Code — anthropics/claude-code Claude Code Skills Highlights Source: anthropics/skills ⚠️ Skills summary generation failed. ⚠️ Summary generation failed. OpenAI Codex — openai/codex ⚠️ Summary generation failed. Gemini CLI ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-12-19</h1>
-<blockquote>
-<p>Generated: 2026-12-19 06:01 UTC | Tools covered: 8</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>Cross-Tool Comparison</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Per-Tool Reports</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills Highlights</h2>
-<blockquote>
-<p>Source: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<p>⚠️ Skills summary generation failed.</p>
-<hr>
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents 生态日报 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-agents</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw 生态日报 2026-12-19 Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-19 06:01 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 ⚠️ 摘要生成失败。 横向生态对比 ⚠️ 摘要生成失败。 同赛道项目详细报告 NanoBot — HKUDS/nanobot ⚠️ 摘要生成失败。 Hermes Agent — nousresearch/hermes-agent ⚠️ 摘要生成失败。 PicoClaw — sipeed/picoclaw ⚠️ 摘要生成失败。 NanoClaw — qwibitai/nanoclaw ⚠️ 摘要生成失败。 NullClaw — nullclaw/nullclaw ⚠️ 摘要生成失败。 IronClaw — nearai/ironclaw 过去24小时...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-19</h1>
-<blockquote>
-<p>Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-19 06:01 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw 项目深度报告</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>横向生态对比</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>同赛道项目详细报告</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents Ecosystem Digest 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-agents-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-agents-en</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw Ecosystem Digest 2026-12-19 Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-19 06:01 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive ⚠️ Summary generation failed. Cross-Ecosystem Comparison ⚠️ Summary generation failed. Peer Project Reports NanoBot — HKUDS/nanobot ⚠️ Summary generation failed. Hermes Agent — nousresearch/hermes-agent ⚠️ Summary generation failed. PicoClaw — sip...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-19</h1>
-<blockquote>
-<p>Issues: 500 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-19 06:01 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw Deep Dive</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Cross-Ecosystem Comparison</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Peer Project Reports</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-trending</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI 开源趋势日报 2026-12-19 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-19 06:01 UTC ⚠️ 趋势报告生成失败。 本日报由 agents-radar 自动生成。</description>
-      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-19</h1>
-<blockquote>
-<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-19 06:01 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ 趋势报告生成失败。</p>
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-12-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-19/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-19/ai-trending-en</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI Open Source Trends 2026-12-19 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-19 06:01 UTC ⚠️ Trending report generation failed. This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-19</h1>
-<blockquote>
-<p>Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-19 06:01 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ Trending report generation failed.</p>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI 工具社区动态日报 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-cli</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-cli</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI 工具社区动态日报 2026-12-18 生成时间: 2026-12-18 06:24 UTC | 覆盖工具: 8 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills 横向对比 ⚠️ 摘要生成失败。 各工具详细报告 Claude Code — anthropics/claude-code Claude Code Skills 社区热点 数据来源: anthropics/skills ⚠️ Skills 摘要生成失败。 ⚠️ 摘要生成失败。 OpenAI Codex — openai/codex ⚠️ 摘要生成失败。 Gemini CLI — google-gemini/gemini-cli ⚠️ 摘要生成失败。 GitHub Copilot CLI — github/copilot-cli ⚠️ 摘要生成失败。 Kimi Code CLI — MoonshotAI/kimi-cli 过去24小时无活动。 ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-18</h1>
-<blockquote>
-<p>生成时间: 2026-12-18 06:24 UTC | 覆盖工具: 8 个</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>横向对比</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>各工具详细报告</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills 社区热点</h2>
-<blockquote>
-<p>数据来源: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<p>⚠️ Skills 摘要生成失败。</p>
-<hr>
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI Tools Digest 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-cli-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-cli-en</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI Tools Community Digest 2026-12-18 Generated: 2026-12-18 06:24 UTC | Tools covered: 8 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code Claude Code Skills Cross-Tool Comparison ⚠️ Summary generation failed. Per-Tool Reports Claude Code — anthropics/claude-code Claude Code Skills Highlights Source: anthropics/skills ⚠️ Skills summary generation failed. ⚠️ Summary generation failed. OpenAI Codex — openai/codex ⚠️ Summary generation failed. Gemini CLI ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-12-18</h1>
-<blockquote>
-<p>Generated: 2026-12-18 06:24 UTC | Tools covered: 8</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>Cross-Tool Comparison</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Per-Tool Reports</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills Highlights</h2>
-<blockquote>
-<p>Source: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<p>⚠️ Skills summary generation failed.</p>
-<hr>
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents 生态日报 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-agents</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw 生态日报 2026-12-18 Issues: 442 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-18 06:24 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 ⚠️ 摘要生成失败。 横向生态对比 ⚠️ 摘要生成失败。 同赛道项目详细报告 NanoBot — HKUDS/nanobot ⚠️ 摘要生成失败。 Hermes Agent — nousresearch/hermes-agent ⚠️ 摘要生成失败。 PicoClaw — sipeed/picoclaw ⚠️ 摘要生成失败。 NanoClaw — qwibitai/nanoclaw ⚠️ 摘要生成失败。 NullClaw — nullclaw/nullclaw 过去24小时无活动。 IronClaw — nearai/ironclaw 过去24小时...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-18</h1>
-<blockquote>
-<p>Issues: 442 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-18 06:24 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw 项目深度报告</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>横向生态对比</h2>
-<p>⚠️ 摘要生成失败。</p>
-<hr>
-<h2>同赛道项目详细报告</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents Ecosystem Digest 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-agents-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-agents-en</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw Ecosystem Digest 2026-12-18 Issues: 442 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-18 06:24 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive ⚠️ Summary generation failed. Cross-Ecosystem Comparison ⚠️ Summary generation failed. Peer Project Reports NanoBot — HKUDS/nanobot ⚠️ Summary generation failed. Hermes Agent — nousresearch/hermes-agent ⚠️ Summary generation failed. PicoClaw — sip...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-18</h1>
-<blockquote>
-<p>Issues: 442 | PRs: 500 | Projects covered: 13 | Generated: 2026-12-18 06:24 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw Deep Dive</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Cross-Ecosystem Comparison</h2>
-<p>⚠️ Summary generation failed.</p>
-<hr>
-<h2>Peer Project Reports</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-trending</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI 开源趋势日报 2026-12-18 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-18 06:24 UTC ⚠️ 趋势报告生成失败。 本日报由 agents-radar 自动生成。</description>
-      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-18</h1>
-<blockquote>
-<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-18 06:24 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ 趋势报告生成失败。</p>
-<hr>
-<p><em>本日报由 <a href="https://github.com/dalen666/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-12-18</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-18/ai-trending-en</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI Open Source Trends 2026-12-18 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-18 06:24 UTC ⚠️ Trending report generation failed. This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-18</h1>
-<blockquote>
-<p>Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-18 06:24 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ Trending report generation failed.</p>
 <hr>
 <p><em>This digest is auto-generated by <a href="https://github.com/dalen666/agents-radar">agents-radar</a>.</em></p>
 ]]></content:encoded>
